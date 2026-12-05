@@ -30,13 +30,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "learning学习/Git基础使用.md",
-                "mode": "preview",
+                "file": "learning学习/嵌入式/PCB/电源/电源公式.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Git基础使用"
+              "title": "电源公式"
             }
           }
         ],
@@ -108,8 +108,7 @@
               "title": "Recent files"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -280,6 +279,9 @@
   },
   "active": "bbce0fced42ab496",
   "lastOpenFiles": [
+    "learning学习/Git基础使用.md",
+    "learning学习/嵌入式/PCB/电源/电源公式.md",
+    "learning学习/嵌入式/PCB/电源",
     "learning学习/嵌入式/STM32/记录基础/GPIO端口.md",
     "learning学习/嵌入式/STM32/记录基础/定时器.md",
     "learning学习/嵌入式/STM32/记录基础/DMA.md",
@@ -304,8 +306,6 @@
     "learning学习/嵌入式/项目.md",
     "learning学习/嵌入式/Qt/案例模板.md",
     "learning学习/八股文/嵌入式.md",
-    "learning学习/电脑快捷键.md",
-    "learning学习/学习日期.md",
     "learning学习/项目",
     "learning学习/嵌入式/项目",
     "Pasted image 20261018231224.png",
@@ -325,7 +325,6 @@
     "learning学习/嵌入式/ESP32/模块",
     "learning学习/模电",
     "learning学习/嵌入式/ESP32/莱罗三角形",
-    "learning学习/嵌入式/STM32/简历.pdf",
     "未命名 1.canvas",
     "未命名 3.canvas",
     "未命名 2.canvas",

@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "电源公式",
+      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
+    },
+    {
       "basename": "Git基础使用",
       "path": "learning学习/Git基础使用.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "个人网站",
       "path": "projects项目文档/个人网站.md"
-    },
-    {
-      "basename": "learning-note",
-      "path": "templates/learning-note.md"
     }
   ],
   "omittedPaths": [],
