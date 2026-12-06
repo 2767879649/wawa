@@ -39,8 +39,7 @@
               "title": "电源公式"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -277,12 +276,12 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "bbce0fced42ab496",
+  "active": "9ee3874c451b7227",
   "lastOpenFiles": [
+    "learning学习/嵌入式/PCB/电源/电源公式.md",
     "learning学习/嵌入式/PCB/电路图/运算放大器.md",
     "Pasted image 20261205193252.png",
     "Pasted image 20261205193104.png",
-    "learning学习/嵌入式/PCB/电源/电源公式.md",
     "learning学习/嵌入式/PCB/电路图",
     "learning学习/嵌入式/PCB/基础元件.md",
     "learning学习/嵌入式/PCB/PCB模块.md",
