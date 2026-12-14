@@ -25,21 +25,6 @@
             }
           },
           {
-            "id": "bbce0fced42ab496",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "learning学习/嵌入式/PCB/电源/电源公式.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "电源公式"
-            }
-          },
-          {
             "id": "6b534580bef9bb66",
             "type": "leaf",
             "state": {
@@ -53,9 +38,23 @@
               "icon": "lucide-file",
               "title": "开始"
             }
+          },
+          {
+            "id": "140645e387d6f217",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "learning学习/嵌入式/PCB/电源/电源公式.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "电源公式"
+            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -74,8 +73,8 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTime",
-                "autoReveal": false,
+                "sortOrder": "byModifiedTime",
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -292,39 +291,40 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "bbce0fced42ab496",
+  "active": "9ee3874c451b7227",
   "lastOpenFiles": [
     "learning学习/嵌入式/FOC/开始.md",
-    "learning学习/嵌入式/FOC/笔记.md",
-    "learning学习/嵌入式/FOC/蛙式板子.md",
-    "learning学习/嵌入式/HAL库/基础函数.md",
     "learning学习/嵌入式/PCB/电源/电源公式.md",
-    "Pasted image 20261212131850.png",
+    "learning学习/嵌入式/HAL库/基础函数.md",
+    "notes笔记/tech/2026-06-20-python-async.md",
+    "notes笔记/life生活/微信机器人.md",
+    "learning学习/Dify使用.md",
+    "learning学习/需要学习.md",
+    "learning学习/Docker.md",
+    "learning学习/Obsitian同步.md",
+    "learning学习/Markdown.md",
+    "learning学习/虚拟机基础使用.md",
+    "learning学习/总结内容.md",
+    "learning学习/学习日期.md",
+    "learning学习/Git基础使用.md",
+    "learning学习/claude/笔记文件/基础知识.md",
+    "learning学习/八股文/嵌入式.md",
+    "learning学习/无人机/开始.md",
+    "learning学习/编程语言/C语言/笔记.md",
+    "learning学习/编程语言/C语言/C与指针.md",
+    "learning学习/模电/记录.md",
+    "learning学习/嵌入式/cJSON/库的使用.md",
     "learning学习/嵌入式/PCB/器件说明/二极管.md",
     "learning学习/嵌入式/PCB/电路图/运算放大器.md",
+    "learning学习/嵌入式/FOC/笔记.md",
+    "learning学习/嵌入式/FOC/蛙式板子.md",
+    "Pasted image 20261212131850.png",
     "learning学习/嵌入式/PCB/器件说明",
     "Pasted image 20261205193252.png",
     "Pasted image 20261205193104.png",
     "learning学习/嵌入式/PCB/电路图",
     "learning学习/嵌入式/PCB/基础元件.md",
-    "learning学习/嵌入式/PCB/PCB模块.md",
-    "learning学习/嵌入式/PCB/电子器件.md",
-    "learning学习/嵌入式/PCB/常用模块/电源模块.md",
-    "learning学习/Git基础使用.md",
     "learning学习/嵌入式/PCB/电源",
-    "learning学习/嵌入式/STM32/记录基础/GPIO端口.md",
-    "learning学习/嵌入式/STM32/记录基础/定时器.md",
-    "learning学习/嵌入式/STM32/记录基础/DMA.md",
-    "learning学习/嵌入式/STM32/记录基础/ADC.md",
-    "learning学习/嵌入式/STM32/记录基础/LED.md",
-    "learning学习/嵌入式/STM32/记录基础/AFIO.md",
-    "learning学习/嵌入式/STM32/记录基础/F103信息.md",
-    "learning学习/嵌入式/STM32/记录基础/通信/SPI通信.md",
-    "learning学习/嵌入式/STM32/记录基础/通信/I2C通信.md",
-    "learning学习/嵌入式/Qt/基础使用.md",
-    "learning学习/嵌入式/STM32/记录基础/基本知识.md",
-    "learning学习/嵌入式/FOC/浩盛FOC板子/遇到的问题.md",
-    "learning学习/嵌入式/FOC/浩盛FOC板子/浩盛FOC.md",
     "learning学习/项目",
     "learning学习/嵌入式/项目",
     "Pasted image 20261018231224.png",
