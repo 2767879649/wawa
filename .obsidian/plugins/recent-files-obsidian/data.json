@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "LQR",
+      "path": "learning学习/嵌入式/算法/LQR.md"
+    },
+    {
       "basename": "基础函数",
       "path": "learning学习/嵌入式/HAL库/基础函数.md"
     },
