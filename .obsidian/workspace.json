@@ -55,7 +55,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -292,10 +292,10 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "6b534580bef9bb66",
+  "active": "bbce0fced42ab496",
   "lastOpenFiles": [
-    "learning学习/嵌入式/FOC/笔记.md",
     "learning学习/嵌入式/FOC/开始.md",
+    "learning学习/嵌入式/FOC/笔记.md",
     "learning学习/嵌入式/FOC/蛙式板子.md",
     "learning学习/嵌入式/HAL库/基础函数.md",
     "learning学习/嵌入式/PCB/电源/电源公式.md",

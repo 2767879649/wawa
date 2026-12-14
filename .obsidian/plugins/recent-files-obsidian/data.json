@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "电源公式",
+      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
+    },
+    {
       "basename": "开始",
       "path": "learning学习/嵌入式/FOC/开始.md"
     },
@@ -15,10 +19,6 @@
     {
       "basename": "基础函数",
       "path": "learning学习/嵌入式/HAL库/基础函数.md"
-    },
-    {
-      "basename": "电源公式",
-      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
     },
     {
       "basename": "二极管",
