@@ -54,8 +54,7 @@
               "title": "编码电机"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -292,8 +291,9 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "1df5ddf31da8503f",
+  "active": "9ee3874c451b7227",
   "lastOpenFiles": [
+    "learning学习/嵌入式/STM32/记录基础/模块/编码电机.md",
     "learning学习/嵌入式/STM32/记录基础/模块/正交编码器.md",
     "learning学习/嵌入式/项目.md",
     "learning学习/嵌入式/算法/LQR.md",
@@ -320,7 +320,6 @@
     "learning学习/模电/记录.md",
     "learning学习/嵌入式/cJSON/库的使用.md",
     "learning学习/嵌入式/PCB/器件说明/二极管.md",
-    "learning学习/嵌入式/PCB/电路图/运算放大器.md",
     "Pasted image 20261212131850.png",
     "learning学习/嵌入式/PCB/器件说明",
     "Pasted image 20261205193252.png",
