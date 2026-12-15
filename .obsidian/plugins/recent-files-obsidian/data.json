@@ -9,6 +9,10 @@
       "path": "learning学习/嵌入式/HAL库/基础函数.md"
     },
     {
+      "basename": "电源公式",
+      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
+    },
+    {
       "basename": "正交编码器",
       "path": "learning学习/嵌入式/STM32/记录基础/模块/正交编码器.md"
     },
@@ -23,10 +27,6 @@
     {
       "basename": "开始",
       "path": "learning学习/嵌入式/FOC/开始.md"
-    },
-    {
-      "basename": "电源公式",
-      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
     },
     {
       "basename": "2026-06-20-python-async",
