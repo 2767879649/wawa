@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "LQR",
+      "path": "learning学习/嵌入式/算法/LQR.md"
+    },
+    {
       "basename": "编码电机",
       "path": "learning学习/嵌入式/STM32/记录基础/模块/编码电机.md"
     },
@@ -19,10 +23,6 @@
     {
       "basename": "项目",
       "path": "learning学习/嵌入式/项目.md"
-    },
-    {
-      "basename": "LQR",
-      "path": "learning学习/嵌入式/算法/LQR.md"
     },
     {
       "basename": "开始",
