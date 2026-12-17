@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "基础函数",
+      "path": "learning学习/嵌入式/HAL库/基础函数.md"
+    },
+    {
+      "basename": "电源公式",
+      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
+    },
+    {
       "basename": "蛙式板子",
       "path": "learning学习/嵌入式/FOC/蛙式板子.md"
     },
@@ -17,10 +25,6 @@
       "path": "learning学习/嵌入式/FOC/浩盛FOC板子/浩盛FOC.md"
     },
     {
-      "basename": "基础函数",
-      "path": "learning学习/嵌入式/HAL库/基础函数.md"
-    },
-    {
       "basename": "遇到的问题",
       "path": "learning学习/嵌入式/FOC/浩盛FOC板子/遇到的问题.md"
     },
@@ -31,10 +35,6 @@
     {
       "basename": "编码电机",
       "path": "learning学习/嵌入式/STM32/记录基础/模块/编码电机.md"
-    },
-    {
-      "basename": "电源公式",
-      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
     },
     {
       "basename": "正交编码器",
