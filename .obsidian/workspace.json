@@ -104,7 +104,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Git",
+                "query": "path:\"learning学习/嵌入式/人脸识别系统（Linus+Qt+opencv）/\" ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -309,6 +309,7 @@
   },
   "active": "228bfa193061227f",
   "lastOpenFiles": [
+    "bai.com.md",
     "templates/notes/52ddfe5c-e202-4c33-bb7e-1f19bf4c5f5d_11.1.md",
     "templates/notes/06ea7157-0618-4224-8360-5e43398c9ab0_11.2.md",
     "templates/notes/2cf23471-33ac-488c-b619-bae9f295a852_11.5.md",
@@ -336,7 +337,6 @@
     "learning学习/Obsitian同步.md",
     "learning学习/Markdown.md",
     "learning学习/虚拟机基础使用.md",
-    "learning学习/总结内容.md",
     "Pasted image 20261212131850.png",
     "learning学习/嵌入式/PCB/器件说明",
     "Pasted image 20261205193252.png",

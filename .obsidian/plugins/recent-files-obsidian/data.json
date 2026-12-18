@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "基础函数",
+      "path": "learning学习/嵌入式/HAL库/基础函数.md"
+    },
+    {
       "basename": "bai.com",
       "path": "bai.com.md"
     },
@@ -31,10 +35,6 @@
     {
       "basename": "Drawing 2026-10-14 12.12.39.excalidraw",
       "path": "Excalidraw/Drawing 2026-10-14 12.12.39.excalidraw.md"
-    },
-    {
-      "basename": "基础函数",
-      "path": "learning学习/嵌入式/HAL库/基础函数.md"
     },
     {
       "basename": "电源公式",
