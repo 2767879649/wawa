@@ -17,7 +17,9 @@
                 "file": "learning学习/嵌入式/HAL库/基础函数.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
