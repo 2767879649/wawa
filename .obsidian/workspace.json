@@ -55,8 +55,26 @@
               "icon": "lucide-file",
               "title": "LQR"
             }
+          },
+          {
+            "id": "3583697e7318ea50",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "learning学习/嵌入式/Linux/指令.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "指令"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -293,8 +311,11 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "9ee3874c451b7227",
+  "active": "3583697e7318ea50",
   "lastOpenFiles": [
+    "learning学习/嵌入式/HAL库/基础函数.md",
+    "learning学习/嵌入式/Linux/指令.md",
+    "learning学习/嵌入式/Linux",
     "bai.com.md",
     "templates/notes/52ddfe5c-e202-4c33-bb7e-1f19bf4c5f5d_11.1.md",
     "templates/notes/06ea7157-0618-4224-8360-5e43398c9ab0_11.2.md",
@@ -304,7 +325,6 @@
     "notes笔记/life生活/微信机器人.md",
     "Excalidraw/Drawing 2026-10-14 12.12.39.excalidraw.md",
     "notes笔记/tech/2026-06-20-python-async.md",
-    "learning学习/嵌入式/HAL库/基础函数.md",
     "learning学习/嵌入式/PCB/电源/电源公式.md",
     "learning学习/嵌入式/FOC/蛙式板子.md",
     "learning学习/嵌入式/FOC/开始.md",
@@ -322,7 +342,6 @@
     "learning学习/Docker.md",
     "learning学习/Obsitian同步.md",
     "learning学习/Markdown.md",
-    "learning学习/虚拟机基础使用.md",
     "Pasted image 20261212131850.png",
     "learning学习/嵌入式/PCB/器件说明",
     "Pasted image 20261205193252.png",
@@ -340,7 +359,6 @@
     "Pasted image 20261007230938.png",
     "Pasted image 20261007230509.png",
     "Pasted image 20261007230258.png",
-    "learning学习/嵌入式/FOC",
     "未命名 1.canvas",
     "未命名 3.canvas",
     "未命名 2.canvas",
