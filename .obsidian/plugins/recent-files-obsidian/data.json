@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Git基础使用",
+      "path": "learning学习/Git基础使用.md"
+    },
+    {
+      "basename": "Obsitian同步",
+      "path": "learning学习/Obsitian同步.md"
+    },
+    {
       "basename": "指令",
       "path": "learning学习/嵌入式/Linux/指令.md"
     },
@@ -85,10 +93,6 @@
       "path": "learning学习/Docker.md"
     },
     {
-      "basename": "Obsitian同步",
-      "path": "learning学习/Obsitian同步.md"
-    },
-    {
       "basename": "Markdown",
       "path": "learning学习/Markdown.md"
     },
@@ -99,10 +103,6 @@
     {
       "basename": "总结内容",
       "path": "learning学习/总结内容.md"
-    },
-    {
-      "basename": "Git基础使用",
-      "path": "learning学习/Git基础使用.md"
     },
     {
       "basename": "基础知识",
