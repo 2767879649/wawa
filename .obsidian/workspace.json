@@ -62,7 +62,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "learning学习/Git基础使用.md",
+                "file": "learning学习/嵌入式/Linux/指令.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -70,7 +70,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Git基础使用"
+              "title": "指令"
             }
           }
         ],
@@ -313,6 +313,7 @@
   },
   "active": "3583697e7318ea50",
   "lastOpenFiles": [
+    "learning学习/Git基础使用.md",
     "learning学习/Obsitian同步.md",
     "learning学习/嵌入式/Linux/指令.md",
     "learning学习/嵌入式/HAL库/基础函数.md",
@@ -341,7 +342,6 @@
     "learning学习/Dify使用.md",
     "learning学习/需要学习.md",
     "learning学习/Docker.md",
-    "learning学习/Markdown.md",
     "Pasted image 20261212131850.png",
     "learning学习/嵌入式/PCB/器件说明",
     "Pasted image 20261205193252.png",
