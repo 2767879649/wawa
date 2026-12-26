@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "learning学习/嵌入式/Linux/指令.md",
+                "file": "learning学习/嵌入式/Linux/T153/使用指南.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -57,7 +57,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "指令"
+              "title": "使用指南"
             }
           },
           {
@@ -317,11 +317,13 @@
   },
   "active": "1df5ddf31da8503f",
   "lastOpenFiles": [
+    "learning学习/嵌入式/Linux/T153/硬件相关.md",
     "learning学习/嵌入式/Linux/T153/使用指南.md",
+    "learning学习/嵌入式/Linux/T153/未命名.md",
+    "learning学习/嵌入式/Linux/指令.md",
     "learning学习/嵌入式/算法/LQR.md",
     "learning学习/嵌入式/PCB/电源/电源公式.md",
     "learning学习/八股文/物联网通信技术.md",
-    "learning学习/嵌入式/Linux/指令.md",
     "learning学习/无人机/开始.md",
     "notes笔记/tech/2026-06-20-python-async.md",
     "learning学习/备考/zigbee/抽题记录.md",
@@ -341,8 +343,6 @@
     "learning学习/备考/嵌入式/填空题.md",
     "learning学习/备考/嵌入式/抽题记录.md",
     "learning学习/备考/嵌入式/大题.md",
-    "learning学习/备考/嵌入式/重点.md",
-    "learning学习/备考/嵌入式.md",
     "learning学习/无人机",
     "notes笔记/tech",
     "learning学习/备考/zigbee",

@@ -1,12 +1,20 @@
 {
   "recentFiles": [
     {
-      "basename": "指令",
-      "path": "learning学习/嵌入式/Linux/指令.md"
-    },
-    {
       "basename": "使用指南",
       "path": "learning学习/嵌入式/Linux/T153/使用指南.md"
+    },
+    {
+      "basename": "硬件相关",
+      "path": "learning学习/嵌入式/Linux/T153/硬件相关.md"
+    },
+    {
+      "basename": "未命名",
+      "path": "learning学习/嵌入式/Linux/T153/未命名.md"
+    },
+    {
+      "basename": "指令",
+      "path": "learning学习/嵌入式/Linux/指令.md"
     },
     {
       "basename": "LQR",
@@ -191,14 +199,6 @@
     {
       "basename": "电脑快捷键",
       "path": "learning学习/电脑快捷键.md"
-    },
-    {
-      "basename": "输入捕获",
-      "path": "learning学习/嵌入式/STM32/记录基础/输入捕获.md"
-    },
-    {
-      "basename": "直流电机（小风扇）",
-      "path": "learning学习/嵌入式/STM32/记录基础/直流电机（小风扇）.md"
     }
   ],
   "omittedPaths": [],
