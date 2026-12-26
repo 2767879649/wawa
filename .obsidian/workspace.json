@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "learning学习/嵌入式/Linux/T153/使用指南.md",
+                "file": "learning学习/嵌入式/Linux/指令.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -57,7 +57,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "使用指南"
+              "title": "指令"
             }
           },
           {
@@ -317,9 +317,9 @@
   },
   "active": "1df5ddf31da8503f",
   "lastOpenFiles": [
-    "learning学习/嵌入式/Linux/T153/硬件相关.md",
-    "learning学习/嵌入式/Linux/T153/使用指南.md",
     "learning学习/嵌入式/Linux/T153/未命名.md",
+    "learning学习/嵌入式/Linux/T153/使用指南.md",
+    "learning学习/嵌入式/Linux/T153/硬件相关.md",
     "learning学习/嵌入式/Linux/指令.md",
     "learning学习/嵌入式/算法/LQR.md",
     "learning学习/嵌入式/PCB/电源/电源公式.md",
