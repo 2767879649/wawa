@@ -35,7 +35,9 @@
                 "file": "learning学习/嵌入式/PCB/电源/电源公式.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "电源公式"
@@ -47,13 +49,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "learning学习/嵌入式/算法/LQR.md",
+                "file": "learning学习/嵌入式/Linux/指令.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "LQR"
+              "title": "指令"
             }
           },
           {
@@ -74,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -311,11 +315,13 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "3583697e7318ea50",
+  "active": "1df5ddf31da8503f",
   "lastOpenFiles": [
-    "learning学习/嵌入式/Linux/指令.md",
-    "learning学习/八股文/物联网通信技术.md",
     "learning学习/嵌入式/Linux/T153/使用指南.md",
+    "learning学习/嵌入式/算法/LQR.md",
+    "learning学习/嵌入式/PCB/电源/电源公式.md",
+    "learning学习/八股文/物联网通信技术.md",
+    "learning学习/嵌入式/Linux/指令.md",
     "learning学习/无人机/开始.md",
     "notes笔记/tech/2026-06-20-python-async.md",
     "learning学习/备考/zigbee/抽题记录.md",
@@ -338,9 +344,7 @@
     "learning学习/备考/嵌入式/重点.md",
     "learning学习/备考/嵌入式.md",
     "learning学习/无人机",
-    "learning学习/学习日期.md",
     "notes笔记/tech",
-    "learning学习/Dify使用.md",
     "learning学习/备考/zigbee",
     "learning学习/备考/试卷",
     "learning学习/备考/嵌入式",
