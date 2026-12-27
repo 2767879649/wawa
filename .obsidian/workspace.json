@@ -59,23 +59,6 @@
               "icon": "lucide-file",
               "title": "指令"
             }
-          },
-          {
-            "id": "3583697e7318ea50",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "learning学习/八股文/物联网通信技术.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "物联网通信技术"
-            }
           }
         ],
         "currentTab": 2
@@ -317,10 +300,11 @@
   },
   "active": "1df5ddf31da8503f",
   "lastOpenFiles": [
+    "learning学习/嵌入式/Linux/软件.md",
+    "learning学习/嵌入式/Linux/指令.md",
+    "learning学习/嵌入式/Linux/T153/使用指南.md",
     "learning学习/嵌入式/Linux/T153/硬件相关.md",
     "learning学习/嵌入式/Linux/T153/未命名.md",
-    "learning学习/嵌入式/Linux/T153/使用指南.md",
-    "learning学习/嵌入式/Linux/指令.md",
     "learning学习/嵌入式/算法/LQR.md",
     "learning学习/嵌入式/PCB/电源/电源公式.md",
     "learning学习/八股文/物联网通信技术.md",
@@ -342,7 +326,6 @@
     "learning学习/备考/嵌入式/选择题.md",
     "learning学习/备考/嵌入式/填空题.md",
     "learning学习/备考/嵌入式/抽题记录.md",
-    "learning学习/备考/嵌入式/大题.md",
     "learning学习/无人机",
     "notes笔记/tech",
     "learning学习/备考/zigbee",
