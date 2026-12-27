@@ -27,23 +27,6 @@
             }
           },
           {
-            "id": "140645e387d6f217",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "learning学习/嵌入式/PCB/电源/电源公式.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "电源公式"
-            }
-          },
-          {
             "id": "1df5ddf31da8503f",
             "type": "leaf",
             "state": {
@@ -61,7 +44,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -300,13 +283,14 @@
   },
   "active": "1df5ddf31da8503f",
   "lastOpenFiles": [
-    "learning学习/嵌入式/Linux/软件.md",
+    "learning学习/嵌入式/HAL库/基础函数.md",
     "learning学习/嵌入式/Linux/指令.md",
+    "learning学习/嵌入式/PCB/电源/电源公式.md",
+    "learning学习/嵌入式/Linux/软件.md",
     "learning学习/嵌入式/Linux/T153/使用指南.md",
     "learning学习/嵌入式/Linux/T153/硬件相关.md",
     "learning学习/嵌入式/Linux/T153/未命名.md",
     "learning学习/嵌入式/算法/LQR.md",
-    "learning学习/嵌入式/PCB/电源/电源公式.md",
     "learning学习/八股文/物联网通信技术.md",
     "learning学习/无人机/开始.md",
     "notes笔记/tech/2026-06-20-python-async.md",
@@ -325,7 +309,6 @@
     "learning学习/备考/试卷/2026-07-03-2147-练习.md",
     "learning学习/备考/嵌入式/选择题.md",
     "learning学习/备考/嵌入式/填空题.md",
-    "learning学习/备考/嵌入式/抽题记录.md",
     "learning学习/无人机",
     "notes笔记/tech",
     "learning学习/备考/zigbee",

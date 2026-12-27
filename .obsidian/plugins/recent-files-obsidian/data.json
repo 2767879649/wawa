@@ -5,6 +5,14 @@
       "path": "learning学习/嵌入式/Linux/指令.md"
     },
     {
+      "basename": "基础函数",
+      "path": "learning学习/嵌入式/HAL库/基础函数.md"
+    },
+    {
+      "basename": "电源公式",
+      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
+    },
+    {
       "basename": "软件",
       "path": "learning学习/嵌入式/Linux/软件.md"
     },
@@ -21,10 +29,6 @@
       "path": "learning学习/嵌入式/算法/LQR.md"
     },
     {
-      "basename": "电源公式",
-      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
-    },
-    {
       "basename": "物联网通信技术",
       "path": "learning学习/八股文/物联网通信技术.md"
     },
@@ -35,10 +39,6 @@
     {
       "basename": "Obsitian同步",
       "path": "learning学习/Obsitian同步.md"
-    },
-    {
-      "basename": "基础函数",
-      "path": "learning学习/嵌入式/HAL库/基础函数.md"
     },
     {
       "basename": "bai.com",
