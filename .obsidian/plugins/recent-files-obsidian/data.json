@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "C++",
+      "path": "learning学习/编程语言/C++.md"
+    },
+    {
       "basename": "指令",
       "path": "learning学习/嵌入式/Linux/指令.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "案例模板",
       "path": "learning学习/嵌入式/Qt/案例模板.md"
-    },
-    {
-      "basename": "电脑快捷键",
-      "path": "learning学习/电脑快捷键.md"
     }
   ],
   "omittedPaths": [],
