@@ -1,4 +1,14 @@
 # C++
+##### 头文件
+`#include <termios.h>` //串口头文件
+`#include <errno.h>` //错误头文件
+##### 函数
+*标准错误流*
+`fprintf(stderr,"tcgetatte error:%s\n",strerror(errno));` //stderr 是报错专用，strerror 将错误号翻译成文字
+
+
+
+
 
 ## 1. 命名空间与基本输入输出 I/O
 
