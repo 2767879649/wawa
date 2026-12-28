@@ -5,14 +5,6 @@
       "path": "learning学习/嵌入式/Linux/指令.md"
     },
     {
-      "basename": "基础函数",
-      "path": "learning学习/嵌入式/HAL库/基础函数.md"
-    },
-    {
-      "basename": "电源公式",
-      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
-    },
-    {
       "basename": "软件",
       "path": "learning学习/嵌入式/Linux/软件.md"
     },
@@ -23,6 +15,14 @@
     {
       "basename": "硬件相关",
       "path": "learning学习/嵌入式/Linux/T153/硬件相关.md"
+    },
+    {
+      "basename": "基础函数",
+      "path": "learning学习/嵌入式/HAL库/基础函数.md"
+    },
+    {
+      "basename": "电源公式",
+      "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
     },
     {
       "basename": "LQR",
