@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "使用指南",
+      "path": "learning学习/嵌入式/Linux/T153/使用指南.md"
+    },
+    {
       "basename": "指令",
       "path": "learning学习/嵌入式/Linux/指令.md"
     },
@@ -11,10 +15,6 @@
     {
       "basename": "硬件相关",
       "path": "learning学习/嵌入式/Linux/T153/硬件相关.md"
-    },
-    {
-      "basename": "使用指南",
-      "path": "learning学习/嵌入式/Linux/T153/使用指南.md"
     },
     {
       "basename": "C++",
