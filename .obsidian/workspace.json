@@ -61,7 +61,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -298,10 +298,10 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "704138462f5c5ca8",
+  "active": "1df5ddf31da8503f",
   "lastOpenFiles": [
-    "learning学习/嵌入式/Linux/T153/使用指南.md",
     "learning学习/嵌入式/Linux/指令.md",
+    "learning学习/嵌入式/Linux/T153/使用指南.md",
     "learning学习/嵌入式/HAL库/基础函数.md",
     "learning学习/嵌入式/Linux/软件.md",
     "learning学习/嵌入式/Linux/T153/硬件相关.md",
