@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "指令",
+      "path": "learning学习/嵌入式/Linux/指令.md"
+    },
+    {
+      "basename": "软件",
+      "path": "learning学习/嵌入式/Linux/软件.md"
+    },
+    {
       "basename": "使用指南",
       "path": "learning学习/嵌入式/Linux/T153/使用指南.md"
     },
@@ -9,16 +17,8 @@
       "path": "learning学习/嵌入式/Linux/T153/硬件相关.md"
     },
     {
-      "basename": "指令",
-      "path": "learning学习/嵌入式/Linux/指令.md"
-    },
-    {
       "basename": "电源公式",
       "path": "learning学习/嵌入式/PCB/电源/电源公式.md"
-    },
-    {
-      "basename": "软件",
-      "path": "learning学习/嵌入式/Linux/软件.md"
     },
     {
       "basename": "基础函数",
