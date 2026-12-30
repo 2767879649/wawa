@@ -61,7 +61,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -298,13 +298,13 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "1df5ddf31da8503f",
+  "active": "704138462f5c5ca8",
   "lastOpenFiles": [
+    "learning学习/嵌入式/Linux/T153/硬件相关.md",
     "learning学习/嵌入式/Linux/T153/使用指南.md",
     "learning学习/嵌入式/Linux/指令.md",
     "learning学习/嵌入式/HAL库/基础函数.md",
     "learning学习/嵌入式/Linux/软件.md",
-    "learning学习/嵌入式/Linux/T153/硬件相关.md",
     "learning学习/编程语言/C++.md",
     "learning学习/嵌入式/PCB/电源/电源公式.md",
     "learning学习/嵌入式/Linux/T153/未命名.md",
