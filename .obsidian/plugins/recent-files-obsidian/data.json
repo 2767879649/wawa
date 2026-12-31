@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "硬件",
+      "path": "learning学习/嵌入式/ESP32/P4X视觉开饭/硬件.md"
+    },
+    {
       "basename": "使用指南",
       "path": "learning学习/嵌入式/Linux/T153/使用指南.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "基础使用",
       "path": "learning学习/嵌入式/Qt/基础使用.md"
-    },
-    {
-      "basename": "案例模板",
-      "path": "learning学习/嵌入式/Qt/案例模板.md"
     }
   ],
   "omittedPaths": [],
