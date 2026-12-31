@@ -27,23 +27,6 @@
             }
           },
           {
-            "id": "1df5ddf31da8503f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "learning学习/嵌入式/Linux/指令.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "指令"
-            }
-          },
-          {
             "id": "704138462f5c5ca8",
             "type": "leaf",
             "state": {
@@ -298,10 +281,10 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "1df5ddf31da8503f",
+  "active": "704138462f5c5ca8",
   "lastOpenFiles": [
-    "learning学习/嵌入式/Linux/软件.md",
     "learning学习/嵌入式/Linux/T153/使用指南.md",
+    "learning学习/嵌入式/Linux/软件.md",
     "learning学习/嵌入式/Linux/指令.md",
     "learning学习/嵌入式/Linux/T153/硬件相关.md",
     "learning学习/嵌入式/PCB/电源/电源公式.md",
