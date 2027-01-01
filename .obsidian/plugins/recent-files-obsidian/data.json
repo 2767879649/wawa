@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "基础使用",
+      "path": "learning学习/嵌入式/Qt/基础使用.md"
+    },
+    {
+      "basename": "案例模板",
+      "path": "learning学习/嵌入式/Qt/案例模板.md"
+    },
+    {
       "basename": "硬件",
       "path": "learning学习/嵌入式/ESP32/P4X视觉开饭/硬件.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "SPI通信",
       "path": "learning学习/嵌入式/STM32/记录基础/通信/SPI通信.md"
-    },
-    {
-      "basename": "I2C通信",
-      "path": "learning学习/嵌入式/STM32/记录基础/通信/I2C通信.md"
-    },
-    {
-      "basename": "基础使用",
-      "path": "learning学习/嵌入式/Qt/基础使用.md"
     }
   ],
   "omittedPaths": [],
