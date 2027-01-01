@@ -32,7 +32,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "learning学习/嵌入式/Qt/基础使用.md",
+                "file": "learning学习/Git基础使用.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -40,7 +40,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "基础使用"
+              "title": "Git基础使用"
             }
           }
         ],
@@ -283,9 +283,9 @@
   },
   "active": "704138462f5c5ca8",
   "lastOpenFiles": [
-    "learning学习/嵌入式/Qt/案例模板.md",
-    "learning学习/嵌入式/Qt/基础使用.md",
     "learning学习/嵌入式/ESP32/P4X视觉开饭/硬件.md",
+    "learning学习/嵌入式/Qt/基础使用.md",
+    "learning学习/嵌入式/Qt/案例模板.md",
     "learning学习/Git基础使用.md",
     "Pasted image 20261231233432.png",
     "learning学习/嵌入式/Linux/T153/使用指南.md",
